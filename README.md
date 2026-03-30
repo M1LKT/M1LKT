@@ -17,10 +17,10 @@
 <!-- GitHub 统计卡片（示例） -->
 <!-- 已替换为你的用户名 M1LKT，预览用，未提交 -->
 ![GitHub stats](https://github-readme-stats-eight-hazel-74.vercel.app/api?username=M1LKT&show_icons=true)
-![Top Langs](https://github-readme-stats-eight-hazel-74.vercel.app/api/top-langs/?username=M1LKT&layout=compact&theme=radical)
+![Top Langs](https://github-readme-stats-eight-hazel-74.vercel.app/api/top-langs/?username=M1LKT&layout=compact)
 
 <!-- 连续贡献与活动图 -->
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=M1LKT&theme=dark)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=M1LKT&theme=light)
 
 
 <!-- 资料汇总卡 -->
